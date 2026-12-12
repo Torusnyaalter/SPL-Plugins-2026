@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **SPL Plugins** for Windows.
-
-<p align="center">
-  <a href="https://spl.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-SPL%20Plugins-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download SPL Plugins">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **SPL Plugins** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[spl.nexustool.fun](https://spl.nexustool.fun/)** |
-| **Full URL** | `https://spl.nexustool.fun/` |
+| **Direct link** | **[Install](https://vbzrmduwikn.stelvano.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — spl.nexustool.fun](https://spl.nexustool.fun/)** (link above)
+1. Open **[Install](https://vbzrmduwikn.stelvano.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://spl.nexustool.fun/"><strong>⬇ Download SPL Plugins now</strong></a></p>
-
----
 
 ## About
 
